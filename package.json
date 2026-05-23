@@ -1,0 +1,24 @@
+{
+  "name": "se_project_news_explorer_backend",
+  "version": "1.0.0",
+  "description": "backend for news explorer",
+  "license": "ISC",
+  "author": "Dylan Woolf",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.6.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.4.0",
+    "globals": "^17.6.0",
+    "nodemon": "^3.1.14"
+  }
+}
